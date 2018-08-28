@@ -10,19 +10,19 @@ The Internal Storage will be referenced as data/media in this description.
 
 These are the main parts of the backup in TWRP:
 
-* The TWRP maintainer may enable `TW_BACKUP_INCLUDE_DATA_MEDIA := true` in the BoardConfig.mk which sets just a default:
+* _**IMPLEMENTED:**_ The TWRP maintainer may enable `TW_BACKUP_INCLUDE_DATA_MEDIA := true` in the BoardConfig.mk which sets just a default:
   * if set `true` it will include data/media in backups
   * if _unset_ or set to `false` not.
 Again this is just a _default_ because:
-* The user can enable/disable the backup inclusion of data/media in `Settings -> General -> Include internal storage in backup`
+* _**IMPLEMENTED:**_ The user can enable/disable the backup inclusion of data/media in `Settings -> General -> Include internal storage in backup`
 * When enabled:
-  * if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
-  * if the user selects the Data partition the backup will be done including data/media (when setting is enabled) or as usual without (when setting is disabled)
+  * _**IMPLEMENTED:**_ if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
+  * _**IMPLEMENTED:**_ if the user selects the Data partition the backup will be done including data/media (when setting is enabled) or as usual without (when setting is disabled)
 
 ### Restore
 
 These are the main parts of the restore in TWRP:
 
-* On restore TWRP tries to detect if the Data backup includes also data/media and if yes it offers the _**choice**_ (default = disabled) to restore including data/media. 
-* If the user do not select the option it will restore without data/meda
-* If the user selects the option a warning page will be displayed and **all files will be overwritten** (no wipe before though). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten.
+* _**IMPLEMENTED:**_ On restore TWRP tries to detect if the Data backup includes also data/media and if yes it offers the _**choice**_ (default = disabled) to restore including data/media. 
+* _**TODO:**_ If the user do not select the option it will restore without data/media
+* _**TODO:**_ If the user selects the option a warning page will be displayed and **all files will be overwritten** (no wipe before though). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten.
