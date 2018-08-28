@@ -31,6 +31,8 @@ These are the main parts of the restore in TWRP:
 
 ## Random TODO / FIX list
 
-* adb backup / restore test
-* twrp binary backup / restore test
+* adb backup / restore test (may not work yet)
+* twrp binary backup / restore test (may not work yet)
 * On restore add the possibility to select data/media only (without the rest of /data)
+* xml translations?!
+* currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
