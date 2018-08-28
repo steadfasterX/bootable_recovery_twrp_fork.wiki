@@ -23,6 +23,7 @@ Again this is just a _default_ because:
 
 These are the main parts of the restore in TWRP:
 
+* _**IMPLEMENTED:**_ On restore TWRP will wipe /data without /data/media in any case (if a user wants a complete clean device he/she must FORMAT data or wipe /data/media in the TWRP advanced menu)
 * _**IMPLEMENTED:**_ On restore TWRP tries to detect if the Data backup includes also data/media and if yes it offers the _**choice**_ (default = disabled) to restore including data/media. 
 * _**TODO:**_ If the user do not select the option it will restore without data/media
 * _**TODO:**_ If the user selects the option a warning page will be displayed and **all files will be overwritten** (no wipe before though). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten.
