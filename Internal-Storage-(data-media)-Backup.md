@@ -36,3 +36,4 @@ These are the main parts of the restore in TWRP:
 * On restore add the possibility to select data/media only (without the rest of /data)
 * xml translations?!
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
+* maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
