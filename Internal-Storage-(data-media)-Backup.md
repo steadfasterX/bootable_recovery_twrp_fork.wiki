@@ -1,6 +1,6 @@
 # About
 
-Describes the concept and implementation of the Internal Storage backup in TWRP.
+Describes the concept and implementation of the Internal Storage backup in TWRP (not noob-friendly).
 
 The Internal Storage will be referenced as data/media in this description.
 
