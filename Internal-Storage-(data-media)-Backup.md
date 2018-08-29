@@ -18,6 +18,7 @@ Again this is just a _default_ because:
 * When enabled:
   * _**IMPLEMENTED:**_ if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
   * _**IMPLEMENTED:**_ if the user selects the Data partition the backup will be done including data/media (when setting is enabled) or as usual without (when setting is disabled)
+* _**TODO:**_ create an own datamedia backup file... (damn that requires to revert a lot of stuff...)
 
 ### Restore
 
