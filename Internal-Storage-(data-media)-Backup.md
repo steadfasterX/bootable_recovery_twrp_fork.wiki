@@ -19,7 +19,7 @@ Again this is just a _default_ because:
   * _**IMPLEMENTED:**_ if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
   * _**IMPLEMENTED:**_ the special data/media "partition" will be displayed and can be chosen for the backup like usual ones can
 * _**IMPLEMENTED:**_ create an own datamedia backup file!!
-* _**TODO:**_ ensure the format of datamedia backup file gets set correctly (currently the same as /data)
+* _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (hard-coded to vfat)
 
 
 ### Restore
