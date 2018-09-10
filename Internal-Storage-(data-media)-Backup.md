@@ -17,17 +17,19 @@ Again this is just a _default_ because:
 * _**IMPLEMENTED:**_ The user can enable/disable the backup inclusion of data/media in `Settings -> General -> Include internal storage in backup`
 * When enabled:
   * _**IMPLEMENTED:**_ if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
-  * _**IMPLEMENTED:**_ if the user selects the Data partition the backup will be done including data/media (when setting is enabled) or as usual without (when setting is disabled)
-* _**TODO:**_ create an own datamedia backup file... (damn that requires to revert a lot of stuff...)
+  * _**IMPLEMENTED:**_ the special data/media "partition" will be displayed and can be chosen for the backup like usual ones can
+* _**IMPLEMENTED:**_ create an own datamedia backup file!!
+* _**TODO:**_ ensure the format of datamedia backup file gets set correctly (currently the same as /data)
+
 
 ### Restore
 
 These are the main parts of the restore in TWRP:
 
-* _**IMPLEMENTED:**_ On restore TWRP will wipe /data without /data/media in any case (if a user wants a complete clean device he/she must FORMAT data or wipe /data/media in the TWRP advanced menu)
-* _**IMPLEMENTED:**_ On restore TWRP tries to detect if the Data backup includes also data/media and if yes it offers the _**choice**_ (default = disabled) to restore including data/media. 
-* _**TODO:**_ If the user do not select the option it will restore without data/media
-* _**TODO:**_ It is possible to restore just the internal storage (data/media):
+* _**IMPLEMENTED:**_ When selecting Data partition TWRP will wipe /data without /data/media as usual
+* _**IMPLEMENTED:**_ When user-setting for data/media is enabled the restore list will show the Internal Storage backup - if the user-setting is disabled the Internal Storage will not be listed for restoring!
+* _**IMPLEMENTED:**_ Selecting the Internal Storage (data/media) TWRP will skip wiping of /data and /data/media - so in fact will wipe **nothing** (if a user wants a complete clean device he/she must FORMAT data or wipe /data/media in the TWRP advanced menu! Thats known and WANTED behavior)
+* _**IMPLEMENTED:**_ It is possible to restore just the Internal Storage (data/media)
 If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/restore data/media
 * _**TODO:**_ If the user selects the option a warning page will be displayed and **all files will be overwritten** (no wipe before though). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten.
 
