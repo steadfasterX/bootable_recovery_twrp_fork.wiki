@@ -16,9 +16,14 @@ These are the main parts of the backup in TWRP:
 Again this is just a _default_ because:
 * _**IMPLEMENTED:**_ The user can enable/disable the backup inclusion of data/media in 
   * `Settings -> General -> Include internal storage in backup/restore`
+  * Example pic: [Settings screen](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_settings.png)
 * When enabled:
   * _**IMPLEMENTED:**_ if the target storage is set to the internal storage it will be reset to external_sd as you can not backup on the same place which you currently backup (technically possible but not implemented that way)
-  * _**IMPLEMENTED:**_ the special data/media "partition" will be displayed and can be chosen for the backup like usual ones can
+  * Example pic: [Backup Storage](https://github.com/steadfasterX/jenkins_scripts/raw/patching/tempdocs/Screenshots/twrp_backup_2_select_storage.png)
+  * _**IMPLEMENTED:**_ the special data/media "partition" will be displayed and can be chosen for the backup like usual ones can but by default will be deselected
+  * Example pic: [Backup List](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_backup_1_default.png)
+  * Example pic: [Select Internal Storage](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_backup_3_select_datamedia.png)
+  * Example pic: [Backup Run](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_backup_4_finished.png)
 * _**IMPLEMENTED:**_ create an own datamedia backup file!!
 * _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (hard-coded to vfat)
 
