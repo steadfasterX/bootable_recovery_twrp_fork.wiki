@@ -38,8 +38,8 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 
 * adb backup / restore test (may not work yet)
 * twrp binary backup / restore test (may not work yet)
-* On restore add the possibility to select data/media only (without the rest of /data)
+* _**IMPLEMENTED:**_  On restore add the possibility to select data/media only (without the rest of /data)
 * xml translations?!
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
-* maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
+* _**IMPLEMENTED:**_ maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
 * bug: initial setup is set but not active for include internal storage (settings, TW_BACKUP_INCLUDE_DATA_MEDIA)
