@@ -31,7 +31,7 @@ These are the main parts of the restore in TWRP:
 * _**IMPLEMENTED:**_ Selecting the Internal Storage (data/media) TWRP will skip wiping of /data and /data/media - so in fact will wipe **nothing** (if a user wants a complete clean device he/she must FORMAT data or wipe /data/media in the TWRP advanced menu! Thats known and WANTED behavior)
 * _**IMPLEMENTED:**_ It is possible to restore just the Internal Storage (data/media)
 If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/restore data/media
-* _**TODO:**_ If the user selects the option a warning page will be displayed and **all files will be overwritten** (no wipe before though). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten.
+* _**IMPLEMENTED:**_ If the user selects the option in settings a warning page will be displayed and **all files will be overwritten** ( no(!) wipe before though ). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten. Thats known and WANTED behavior. If a full clean data/media is needed the Wipe menu has to be used.
 
 
 ## Random TODO / FIX list
