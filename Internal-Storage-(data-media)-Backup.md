@@ -34,11 +34,13 @@ These are the main parts of the restore in TWRP:
 
 * _**IMPLEMENTED:**_ When selecting Data partition TWRP will wipe /data without /data/media as usual
 * _**IMPLEMENTED:**_ When user-setting for data/media is enabled the restore list will show the Internal Storage backup - if the user-setting is disabled the Internal Storage will not be listed for restoring!
+  * Example pic: [Restore Select](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_restore_1_select.png)
 * _**IMPLEMENTED:**_ Selecting the Internal Storage (data/media) TWRP will skip wiping of /data and /data/media - so in fact will wipe **nothing** (if a user wants a complete clean device he/she must FORMAT data or wipe /data/media in the TWRP advanced menu! Thats known and WANTED behavior)
 * _**IMPLEMENTED:**_ It is possible to restore just the Internal Storage (data/media)
 If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/restore data/media
 * _**IMPLEMENTED:**_ If the user selected the "Include internal Storage" option in settings a warning page will be displayed and **all files will be overwritten** ( no(!) wipe before though ). That means files which are not in the backup stay there and files which are named exactly the same as in the backup gets overwritten. Thats known and WANTED behavior. If a full clean data/media is needed the Wipe menu has to be used.
-
+  * Example pic: [Restore Warning](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_restore_2_warning.png)
+  * Example pic: [Restore Progress](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_restore_3_progress.png)
 
 ## Random TODO / FIX list
 
