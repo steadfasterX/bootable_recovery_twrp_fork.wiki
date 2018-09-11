@@ -10,7 +10,7 @@ The Internal Storage will be referenced as data/media in this description.
 
 These are the main parts of the backup in TWRP:
 
-* _**IMPLEMENTED:**_ The TWRP maintainer may enable `TW_BACKUP_INCLUDE_DATA_MEDIA := true` in the BoardConfig.mk which sets just a default:
+* _**IMPLEMENTED:**_ The TWRP maintainer may enable `TW_BACKUP_ALLOW_DATA_MEDIA := true` in the BoardConfig.mk which sets just a default:
   * if set `true` it will include data/media in backups
   * if _unset_ or set to `false` not.
 Again this is just a _default_ because:
