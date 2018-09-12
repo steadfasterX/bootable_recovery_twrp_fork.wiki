@@ -44,6 +44,7 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 
 ## Random TODO / FIX list
 
+* remove all sfxdebug log infos
 * when datamedia backup is enabled and no external sdcard is available the target backup storage will be set to external sdcard regardless. This results in non-working backups (as all goes to the ramdisk..)
 --> that parts must be fixed:
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/data.cpp#L631
@@ -52,8 +53,8 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 * twrp binary backup / restore test (may not work yet)
 * _**IMPLEMENTED:**_  On restore add the possibility to select data/media only (without the rest of /data)
 * xml translations:
-  * en (almost completed) all new overwrite values still missing
-  * de
+  *  _**IMPLEMENTED:**_ en
+  *  _**IMPLEMENTED:**_ de
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
 * _**IMPLEMENTED:**_ maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
 * _**FIXED:**_ bug: initial setup is set but not active for include internal storage (settings, TW_BACKUP_ALLOW_DATA_MEDIA)
