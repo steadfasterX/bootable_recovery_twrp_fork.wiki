@@ -1,7 +1,7 @@
 # Table of Contents
 1. [About](#About)
-1. [General Backup](#general-backup)
-1. [General Restore](#general-restore)
+1. [GUI Backup](#gui-backup)
+1. [GUI Restore](#gui-restore)
 1. [ADB Backup](#adb-backup)
 1. [ADB Restore](#adb-restore)
 1. [Random TODO/Fix list](#random-todo--fix-list)
@@ -16,7 +16,7 @@ The Internal Storage will be referenced as data/media in this description.
 
 ## Concept 
 
-### General Backup
+### GUI Backup
 
 These are the main parts of the backup in TWRP:
 
@@ -38,7 +38,7 @@ Again this is just a _default_ because:
 * _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (autodetected)
 
 
-### General Restore
+### GUI Restore
 
 These are the main parts of the restore in TWRP:
 
