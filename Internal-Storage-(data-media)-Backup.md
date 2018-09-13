@@ -5,6 +5,8 @@
 1. [ADB Backup](#adb-backup)
 1. [ADB Restore](#adb-restore)
 1. [Random TODO/Fix list](#random-todo--fix-list)
+1. [Tests](#tests)
+
 
 ***
 
@@ -78,7 +80,6 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 --> that parts must be fixed:
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/data.cpp#L631
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/partitionmanager.cpp#L2187-L2188
-* twrp binary backup / restore test (may not work yet)
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
 ----
 * _**IMPLEMENTED:**_  On restore add the possibility to select data/media only (without the rest of /data)
@@ -87,3 +88,16 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
   *  _**TRANSLATED:**_ de
 * _**IMPLEMENTED:**_ maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
 * _**FIXED:**_ bug: initial setup is set but not active for include internal storage (settings, TW_BACKUP_ALLOW_DATA_MEDIA)
+
+## Tests
+
+The following is a non-exhaustive list of tests to complete (striked are DONE):
+
+* ~GUI Backup~
+* ~GUI Restore~
+* ~ADB Backup~
+* ADB Restore
+* adopted storage enabled
+* device encrypted
+* OTG (I can't test that..)
+* twrp CLI
