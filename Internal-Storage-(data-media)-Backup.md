@@ -14,6 +14,10 @@ Describes the concept and implementation of the Internal Storage backup in TWRP 
 
 The Internal Storage will be referenced as data/media in this description.
 
+Related github issues:
+* https://github.com/TeamWin/Team-Win-Recovery-Project/issues/276
+* https://github.com/TeamWin/Team-Win-Recovery-Project/issues/176
+
 ## Concept 
 
 ### GUI Backup
