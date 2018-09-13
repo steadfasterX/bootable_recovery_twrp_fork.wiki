@@ -25,7 +25,7 @@ Again this is just a _default_ because:
   * Example pic: [Select Internal Storage](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_backup_3_select_datamedia.png)
   * Example pic: [Backup Run](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_backup_4_finished.png)
 * _**IMPLEMENTED:**_ create an own datamedia backup file!!
-* _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (hard-coded to vfat)
+* _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (autodetected)
 
 
 ### Restore
