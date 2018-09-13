@@ -6,7 +6,7 @@ The Internal Storage will be referenced as data/media in this description.
 
 ## Concept 
 
-### Backup
+### General Backup
 
 These are the main parts of the backup in TWRP:
 
@@ -28,7 +28,7 @@ Again this is just a _default_ because:
 * _**IMPLEMENTED:**_ ensure the format of datamedia backup file gets set correctly (autodetected)
 
 
-### Restore
+### General Restore
 
 These are the main parts of the restore in TWRP:
 
@@ -42,6 +42,21 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
   * Example pic: [Restore Warning](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_restore_2_warning.png)
   * Example pic: [Restore Progress](https://raw.githubusercontent.com/steadfasterX/jenkins_scripts/patching/tempdocs/Screenshots/twrp_restore_3_progress.png)
 
+
+### ADB Backup
+
+* _**IMPLEMENTED:**_ `adb backup --twrp data/media` for example will just backup the Internal Storage 
+* _**TO-DO:**_ optimize `data/media` to e.g. `internalstorage` or `internal` instead
+* _**TO-DO:**_ backup-size calculation is wrong (missing corrected datamedia handling)
+
+
+### ADB Restore
+
+* _**TO-DO:**_ restore (atm crashing)
+* _**TO-DO:**_ check if we can force the warning page like in the regular backup when datamedia gets restored..
+
+----
+
 ## Random TODO / FIX list
 
 * remove all sfxdebug log infos
@@ -49,16 +64,13 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 --> that parts must be fixed:
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/data.cpp#L631
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/partitionmanager.cpp#L2187-L2188
-* adb backup/restore
-  * _**IMPLEMENTED:**_ backup
-    * `adb backup --twrp data/media` for example will just backup the Internal Storage --> TODO: optimize that to e.g. 'internalstorage' or 'internal' instead
-  * _**TO-DO:**_ backup-size calculation is wrong (missing corrected datamedia handling)
-  * _**TO-DO:**_ restore (atm crashing)
 * twrp binary backup / restore test (may not work yet)
+
+
 * _**IMPLEMENTED:**_  On restore add the possibility to select data/media only (without the rest of /data)
 * xml translations:
-  *  _**IMPLEMENTED:**_ en
-  *  _**IMPLEMENTED:**_ de
+  *  _**IMPLEMENTED:**_ ALL (based on en.xml)
+  *  _**TRANSLATED:**_ de
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
 * _**IMPLEMENTED:**_ maybe: set text dynamic for Data in the partition listing: "Data incl. internal storage" and "Data excl. internal storage"
 * _**FIXED:**_ bug: initial setup is set but not active for include internal storage (settings, TW_BACKUP_ALLOW_DATA_MEDIA)
