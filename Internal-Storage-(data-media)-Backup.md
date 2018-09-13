@@ -100,19 +100,23 @@ The following is a non-exhaustive list of tests to complete (striked are DONE):
 * ADB
   * ~backup~
   * ~restore~
-* adopted storage enabled
-  * GUI backup
-  * ADB backup
-  * GUI restore
-  * ADB restore
-* device encrypted
-  * GUI backup
-  * ADB backup
-  * GUI restore
-  * ADB restore
 * OTG (I can't test that..)
   * backup
   * restore
 * twrp CLI
   * backup
   * restore
+* adopted storage enabled
+  * GUI backup
+  * ADB backup
+  * OTG backup (I cant test that)
+  * GUI restore
+  * ADB restore
+  * OTG restore (I cant test that)
+* device encrypted
+  * GUI backup
+  * ADB backup
+  * OTG backup (I cant test that)
+  * GUI restore
+  * ADB restore
+  * OTG restore (I cant test that)
