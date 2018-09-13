@@ -93,11 +93,21 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 
 The following is a non-exhaustive list of tests to complete (striked are DONE):
 
-* ~GUI Backup~
-* ~GUI Restore~
-* ~ADB Backup~
-* ADB Restore
+* GUI
+  * ~backup~
+  * ~restore~
+* ADB
+  * ~backup~
+  * ~restore~
 * adopted storage enabled
+  * backup
+  * restore
 * device encrypted
+  * backup
+  * restore
 * OTG (I can't test that..)
+  * backup
+  * restore
 * twrp CLI
+  * backup
+  * restore
