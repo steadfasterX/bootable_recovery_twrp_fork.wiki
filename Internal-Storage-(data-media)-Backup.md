@@ -1,3 +1,13 @@
+# Table of Contents
+1. [About](#About)
+1. [General Backup](#general-backup)
+1. [General Restore](#general-restore)
+1. [ADB Backup](#adb-backup)
+1. [ADB Restore](#adb-restore)
+1. [Random TODO/Fix list](#random-todo--fix-list)
+
+***
+
 # About
 
 Describes the concept and implementation of the Internal Storage backup in TWRP (not noob-friendly).
