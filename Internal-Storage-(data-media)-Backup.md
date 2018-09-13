@@ -100,11 +100,15 @@ The following is a non-exhaustive list of tests to complete (striked are DONE):
   * ~backup~
   * ~restore~
 * adopted storage enabled
-  * backup
-  * restore
+  * GUI backup
+  * ADB backup
+  * GUI restore
+  * ADB restore
 * device encrypted
-  * backup
-  * restore
+  * GUI backup
+  * ADB backup
+  * GUI restore
+  * ADB restore
 * OTG (I can't test that..)
   * backup
   * restore
