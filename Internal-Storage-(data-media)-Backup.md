@@ -80,6 +80,7 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 --> that parts must be fixed:
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/data.cpp#L631
   * https://github.com/steadfasterX/bootable_recovery_twrp_fork/blob/android-8.1_datamedia-WIP/partitionmanager.cpp#L2187-L2188
+  * possible alternative: popup telling to use ADB backup instead?!
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
 * merge patch to android-9.0
 * upload code for review to TWRP gerrit :1st_place_medal: 
