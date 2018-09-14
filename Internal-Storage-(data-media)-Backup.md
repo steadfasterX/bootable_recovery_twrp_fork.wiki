@@ -69,6 +69,7 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
 ### ADB Restore
 
 * _**FIXED:**_ fix crashing on restoring datamedia
+* _**TO-DO:**_ fully working restore (atm WIP)
 * _**TO-DO:**_ check if we can force the warning page like in the regular backup when datamedia gets restored..
 
 ----
