@@ -84,9 +84,10 @@ If the user do not select _Data_ but _Internal Storage_ TWRP will only extract/r
   * possible alternative: popup telling to use ADB backup instead?!
 * currently the changes only were made in portrait.xml -> need to be adjusted for watch, landscape..
 * upload code for review to TWRP gerrit :1st_place_medal: 
-* _**WIP:**_ merge patch to android-9.0 ([code]
+* _**WIP:**_ merge patch to android-9.0 ([code](https://github.com/steadfasterX/bootable_recovery_twrp_fork/commits/android-9.0_datamedia-WIP))
+
 ----
-(https://github.com/steadfasterX/bootable_recovery_twrp_fork/commits/android-9.0_datamedia-WIP))
+
 * _**IMPLEMENTED:**_  On restore add the possibility to select data/media only (without the rest of /data)
 * xml translations:
   *  _**IMPLEMENTED:**_ ALL (based on en.xml)
