@@ -6,7 +6,7 @@
 1. [ADB Restore](#adb-restore)
 1. [Random TODO/Fix list](#random-todo--fix-list)
 1. [Tests](#tests)
-1. [Known issues](#issues)
+1. [Known issues](#known-issues)
 
 ***
 
