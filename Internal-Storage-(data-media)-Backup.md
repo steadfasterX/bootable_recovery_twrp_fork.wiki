@@ -6,7 +6,7 @@
 1. [ADB Restore](#adb-restore)
 1. [Random TODO/Fix list](#random-todo--fix-list)
 1. [Tests](#tests)
-
+1. [Known issues](#issues)
 
 ***
 
@@ -125,3 +125,7 @@ The following is a non-exhaustive list of tests to complete (striked are DONE):
   * GUI restore
   * ADB restore
   * OTG restore (I cant test that)
+
+## Known issues
+
+https://github.com/steadfasterX/bootable_recovery_twrp_fork/issues
